@@ -1,0 +1,71 @@
+[0.029s] Invoking command in '/root/ros2_ws/build/om_gravity_compensation_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/ros2_controller/om_gravity_compensation_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/om_gravity_compensation_controller
+[0.154s] -- The CXX compiler identification is GNU 13.3.0
+[0.182s] -- Detecting CXX compiler ABI info
+[0.358s] -- Detecting CXX compiler ABI info - done
+[0.373s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.373s] -- Detecting CXX compile features
+[0.374s] -- Detecting CXX compile features - done
+[0.384s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.626s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.763s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.877s] -- Found angles: 1.16.0 (/opt/ros/jazzy/share/angles/cmake)
+[0.887s] -- Found control_msgs: 5.4.1 (/opt/ros/jazzy/share/control_msgs/cmake)
+[0.994s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.032s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.075s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.120s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.413s] -- Found control_toolbox: 4.5.0 (/opt/ros/jazzy/share/control_toolbox/cmake)
+[1.532s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.542s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.964s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.029s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.120s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.488s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[3.491s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.491s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.651s] -- Found controller_interface: 4.32.0 (/opt/ros/jazzy/share/controller_interface/cmake)
+[3.789s] -- Found kdl_parser: 2.11.0 (/opt/ros/jazzy/share/kdl_parser/cmake)
+[3.996s] -- Configuring done (4.0s)
+[4.050s] -- Generating done (0.0s)
+[4.061s] -- Build files have been written to: /root/ros2_ws/build/om_gravity_compensation_controller
+[4.088s] Invoked command in '/root/ros2_ws/build/om_gravity_compensation_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/ros2_controller/om_gravity_compensation_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/om_gravity_compensation_controller
+[4.089s] Invoking command in '/root/ros2_ws/build/om_gravity_compensation_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/om_gravity_compensation_controller -- -j8 -l8
+[4.191s] [ 25%] Running `/opt/ros/jazzy/bin/generate_parameter_library_cpp /root/ros2_ws/build/om_gravity_compensation_controller/include/om_gravity_compensation_controller/gravity_compensation_controller_parameters.hpp /root/ros2_ws/src/open_manipulator/ros2_controller/om_gravity_compensation_controller/src/gravity_compensation_controller_parameters.yaml `
+[5.420s] [ 50%] Creating deprecated header file /root/ros2_ws/build/om_gravity_compensation_controller/include/gravity_compensation_controller_parameters.hpp
+[5.455s] [ 50%] Built target gravity_compensation_controller_parameters
+[5.499s] [ 75%] Building CXX object CMakeFiles/gravity_compensation_controller.dir/src/gravity_compensation_controller.cpp.o
+[71.260s] [100%] Linking CXX shared library libgravity_compensation_controller.so
+[71.812s] [100%] Built target gravity_compensation_controller
+[71.837s] Invoked command in '/root/ros2_ws/build/om_gravity_compensation_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/om_gravity_compensation_controller -- -j8 -l8
+[71.838s] Invoking command in '/root/ros2_ws/build/om_gravity_compensation_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/om_gravity_compensation_controller
+[71.865s] -- Install configuration: "Release"
+[71.866s] -- Execute custom install script
+[71.867s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/include/om_gravity_compensation_controller/gravity_compensation_controller_parameters.hpp
+[71.888s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller//gravity_compensation_plugin.xml
+[71.923s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/include/gravity_compensation_controller/gravity_compensation_controller/gravity_compensation_controller.hpp
+[71.958s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/include/gravity_compensation_controller/gravity_compensation_controller/visibility_control.h
+[71.978s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/library_path.sh
+[72.014s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/library_path.dsv
+[72.043s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/ament_index/resource_index/package_run_dependencies/om_gravity_compensation_controller
+[72.095s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/ament_index/resource_index/parent_prefix_path/om_gravity_compensation_controller
+[72.128s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/ament_prefix_path.sh
+[72.157s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/ament_prefix_path.dsv
+[72.192s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/path.sh
+[72.213s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/environment/path.dsv
+[72.233s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/local_setup.bash
+[72.272s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/local_setup.sh
+[72.301s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/local_setup.zsh
+[72.332s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/local_setup.dsv
+[72.360s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/package.dsv
+[72.407s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/ament_index/resource_index/packages/om_gravity_compensation_controller
+[72.425s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/om_gravity_compensation_controller
+[72.470s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[72.511s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/ament_cmake_export_targets-extras.cmake
+[72.531s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/om_gravity_compensation_controllerConfig.cmake
+[72.559s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/om_gravity_compensation_controllerConfig-version.cmake
+[72.591s] -- Symlinking: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/package.xml
+[72.623s] -- Installing: /root/ros2_ws/install/om_gravity_compensation_controller/lib/libgravity_compensation_controller.so
+[72.638s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/om_gravity_compensation_controller/lib/libgravity_compensation_controller.so" to ""
+[72.638s] -- Installing: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/export_gravity_compensation_controllerExport.cmake
+[72.638s] -- Installing: /root/ros2_ws/install/om_gravity_compensation_controller/share/om_gravity_compensation_controller/cmake/export_gravity_compensation_controllerExport-release.cmake
+[72.638s] Invoked command in '/root/ros2_ws/build/om_gravity_compensation_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/om_gravity_compensation_controller

@@ -1,0 +1,24 @@
+[0.141s] Invoking command in '/root/ros2_ws/build/open_manipulator_collision': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/open_manipulator_collision -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/open_manipulator_collision
+[0.181s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.751s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.824s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.886s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.911s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.938s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.974s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.098s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.104s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.241s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.366s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.392s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.485s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.602s] -- Found kdl_parser: 2.11.0 (/opt/ros/jazzy/share/kdl_parser/cmake)
+[1.611s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.612s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.618s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[2.316s] -- Configuring done (2.2s)
+[2.433s] -- Generating done (0.1s)
+[2.451s] -- Build files have been written to: /root/ros2_ws/build/open_manipulator_collision
+[2.483s] Invoked command in '/root/ros2_ws/build/open_manipulator_collision' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/open_manipulator_collision -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/open_manipulator_collision
+[2.484s] Invoking command in '/root/ros2_ws/build/open_manipulator_collision': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/open_manipulator_collision -- -j6 -l6
+[2.753s] [ 50%] [32mBuilding CXX object CMakeFiles/self_collision_node.dir/src/self_collision_node.cpp.o[0m

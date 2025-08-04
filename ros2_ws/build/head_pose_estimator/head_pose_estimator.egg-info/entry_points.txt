@@ -1,0 +1,2 @@
+[console_scripts]
+head_pose_node = head_pose_estimator.head_pose_node:main

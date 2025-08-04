@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: head-pose-estimator
+Version: 0.1.0
+Summary: 6DoF Head Pose Estimator using MediaPipe and RealSense RGB+D
+Maintainer: your_name
+Maintainer-email: your@email.com
+License: MIT

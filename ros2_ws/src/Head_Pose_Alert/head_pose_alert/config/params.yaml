@@ -1,0 +1,4 @@
+head_pose_node:
+  ros__parameters:
+     video_input: 0
+     threshold: [-35.0, 35.0, 10.0, -30.0]

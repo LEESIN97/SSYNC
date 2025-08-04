@@ -1,0 +1,37 @@
+/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+!!
+
+        ********************************************************************************
+        Usage of dash-separated 'script-dir' will not be supported in future
+        versions. Please use the underscore name 'script_dir' instead.
+
+        This deprecation is overdue, please update your project and remove deprecated
+        calls to avoid build errors in the future.
+
+        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+        ********************************************************************************
+
+!!
+  opt = self.warn_dash_deprecation(opt, section)
+running egg_info
+writing ../../../build/head_pose_alert/head_pose_alert.egg-info/PKG-INFO
+writing dependency_links to ../../../build/head_pose_alert/head_pose_alert.egg-info/dependency_links.txt
+writing entry points to ../../../build/head_pose_alert/head_pose_alert.egg-info/entry_points.txt
+writing requirements to ../../../build/head_pose_alert/head_pose_alert.egg-info/requires.txt
+writing top-level names to ../../../build/head_pose_alert/head_pose_alert.egg-info/top_level.txt
+reading manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'
+writing manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying launch/head_pose_alert.launch.py -> /root/ros2_ws/install/head_pose_alert/share/head_pose_alert/launch
+running install_egg_info
+removing '/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info' (and everything under it)
+Copying ../../../build/head_pose_alert/head_pose_alert.egg-info to /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info
+running install_scripts
+Installing head_pose_alert script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+Installing headpose_to_joint script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+Installing mqtt_motor_node script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+writing list of installed files to '/root/ros2_ws/build/head_pose_alert/install.log'

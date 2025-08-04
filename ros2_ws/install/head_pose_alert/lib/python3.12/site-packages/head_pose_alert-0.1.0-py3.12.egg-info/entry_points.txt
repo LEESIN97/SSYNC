@@ -1,0 +1,4 @@
+[console_scripts]
+head_pose_alert = head_pose_alert.head_pose_alert:main
+headpose_to_joint = head_pose_alert.headpose_to_joint:main
+mqtt_motor_node = head_pose_alert.mqtt_motor_node:main

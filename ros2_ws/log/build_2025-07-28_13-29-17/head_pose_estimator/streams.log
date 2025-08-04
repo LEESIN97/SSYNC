@@ -1,0 +1,24 @@
+[1.702s] Invoking command in '/root/ros2_ws/src/head_pose_estimator': PYTHONPATH=/root/ros2_ws/build/head_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/head_pose_estimator build --build-base /root/ros2_ws/build/head_pose_estimator/build install --record /root/ros2_ws/build/head_pose_estimator/install.log --single-version-externally-managed install_data
+[2.305s] running egg_info
+[2.341s] writing ../../build/head_pose_estimator/head_pose_estimator.egg-info/PKG-INFO
+[2.341s] writing dependency_links to ../../build/head_pose_estimator/head_pose_estimator.egg-info/dependency_links.txt
+[2.341s] writing entry points to ../../build/head_pose_estimator/head_pose_estimator.egg-info/entry_points.txt
+[2.342s] writing requirements to ../../build/head_pose_estimator/head_pose_estimator.egg-info/requires.txt
+[2.342s] writing top-level names to ../../build/head_pose_estimator/head_pose_estimator.egg-info/top_level.txt
+[2.417s] reading manifest file '../../build/head_pose_estimator/head_pose_estimator.egg-info/SOURCES.txt'
+[2.419s] writing manifest file '../../build/head_pose_estimator/head_pose_estimator.egg-info/SOURCES.txt'
+[2.419s] running build
+[2.419s] running build_py
+[2.420s] copying head_pose_estimator/head_pose_estimator.py -> /root/ros2_ws/build/head_pose_estimator/build/lib/head_pose_estimator
+[2.421s] running install
+[2.434s] running install_lib
+[2.472s] copying /root/ros2_ws/build/head_pose_estimator/build/lib/head_pose_estimator/head_pose_estimator.py -> /root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages/head_pose_estimator
+[2.474s] byte-compiling /root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages/head_pose_estimator/head_pose_estimator.py to head_pose_estimator.cpython-312.pyc
+[2.477s] running install_data
+[2.477s] running install_egg_info
+[2.517s] removing '/root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages/head_pose_estimator-0.1.0-py3.12.egg-info' (and everything under it)
+[2.517s] Copying ../../build/head_pose_estimator/head_pose_estimator.egg-info to /root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages/head_pose_estimator-0.1.0-py3.12.egg-info
+[2.520s] running install_scripts
+[2.782s] Installing head_pose_node script to /root/ros2_ws/install/head_pose_estimator/lib/head_pose_estimator
+[2.782s] writing list of installed files to '/root/ros2_ws/build/head_pose_estimator/install.log'
+[2.866s] Invoked command in '/root/ros2_ws/src/head_pose_estimator' returned '0': PYTHONPATH=/root/ros2_ws/build/head_pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/head_pose_estimator build --build-base /root/ros2_ws/build/head_pose_estimator/build install --record /root/ros2_ws/build/head_pose_estimator/install.log --single-version-externally-managed install_data

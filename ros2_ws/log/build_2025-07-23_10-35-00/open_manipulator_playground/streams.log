@@ -1,0 +1,83 @@
+[0.039s] Invoking command in '/root/ros2_ws/build/open_manipulator_playground': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/open_manipulator_playground -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/open_manipulator_playground
+[0.342s] -- The C compiler identification is GNU 13.3.0
+[0.654s] -- The CXX compiler identification is GNU 13.3.0
+[0.762s] -- Detecting C compiler ABI info
+[1.381s] -- Detecting C compiler ABI info - done
+[1.419s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.419s] -- Detecting C compile features
+[1.419s] -- Detecting C compile features - done
+[1.506s] -- Detecting CXX compiler ABI info
+[2.218s] -- Detecting CXX compiler ABI info - done
+[2.229s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.239s] -- Detecting CXX compile features
+[2.240s] -- Detecting CXX compile features - done
+[2.254s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.000s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.596s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.860s] -- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[4.562s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread 
+[5.023s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[5.166s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[5.325s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.494s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.242s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[7.629s] -- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[8.963s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[8.963s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[8.963s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[8.963s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[8.964s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.088s] -- Found rclcpp_lifecycle: 28.1.10 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[9.241s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem 
+[9.506s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[9.507s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[10.265s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono 
+[10.443s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options 
+[10.530s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread 
+[11.067s] -- Configuring done (11.0s)
+[11.364s] -- Generating done (0.2s)
+[11.402s] -- Build files have been written to: /root/ros2_ws/build/open_manipulator_playground
+[11.494s] Invoked command in '/root/ros2_ws/build/open_manipulator_playground' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /root/ros2_ws/src/open_manipulator/open_manipulator_playground -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/open_manipulator_playground
+[11.495s] Invoking command in '/root/ros2_ws/build/open_manipulator_playground': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/open_manipulator_playground -- -j8 -l8
+[11.824s] [ 16%] Building CXX object CMakeFiles/open_manipulator_x_hello_moveit.dir/src/open_manipulator_x_hello_moveit.cpp.o
+[39.573s] [ 33%] Linking CXX executable open_manipulator_x_hello_moveit
+[40.175s] [ 33%] Built target open_manipulator_x_hello_moveit
+[40.278s] [ 50%] Building CXX object CMakeFiles/omy_3m_hello_moveit.dir/src/omy_3m_hello_moveit.cpp.o
+[57.518s] [ 66%] Linking CXX executable omy_3m_hello_moveit
+[58.053s] [ 66%] Built target omy_3m_hello_moveit
+[58.090s] [ 83%] Building CXX object CMakeFiles/omy_f3m_hello_moveit.dir/src/omy_f3m_hello_moveit.cpp.o
+[73.844s] [100%] Linking CXX executable omy_f3m_hello_moveit
+[74.373s] [100%] Built target omy_f3m_hello_moveit
+[74.391s] Invoked command in '/root/ros2_ws/build/open_manipulator_playground' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/open_manipulator_playground -- -j8 -l8
+[74.393s] Invoking command in '/root/ros2_ws/build/open_manipulator_playground': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/open_manipulator_playground
+[74.407s] -- Install configuration: "Release"
+[74.407s] -- Execute custom install script
+[74.408s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/include/open_manipulator_playground/omy_3m_hello_moveit.h
+[74.423s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/include/open_manipulator_playground/omy_f3m_hello_moveit.h
+[74.439s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/include/open_manipulator_playground/open_manipulator_x_hello_moveit.h
+[74.454s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/ament_index/resource_index/package_run_dependencies/open_manipulator_playground
+[74.470s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/ament_index/resource_index/parent_prefix_path/open_manipulator_playground
+[74.485s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/environment/ament_prefix_path.sh
+[74.499s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/environment/ament_prefix_path.dsv
+[74.514s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/environment/path.sh
+[74.529s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/environment/path.dsv
+[74.544s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/local_setup.bash
+[74.559s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/local_setup.sh
+[74.574s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/local_setup.zsh
+[74.589s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/local_setup.dsv
+[74.604s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/package.dsv
+[74.620s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/ament_index/resource_index/packages/open_manipulator_playground
+[74.636s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/ament_cmake_export_include_directories-extras.cmake
+[74.651s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/ament_cmake_export_targets-extras.cmake
+[74.667s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/open_manipulator_playgroundConfig.cmake
+[74.682s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/open_manipulator_playgroundConfig-version.cmake
+[74.697s] -- Symlinking: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/package.xml
+[74.713s] -- Installing: /root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/open_manipulator_x_hello_moveit
+[74.713s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/open_manipulator_x_hello_moveit" to ""
+[74.713s] -- Installing: /root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/omy_f3m_hello_moveit
+[74.714s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/omy_f3m_hello_moveit" to ""
+[74.714s] -- Installing: /root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/omy_3m_hello_moveit
+[74.715s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/open_manipulator_playground/lib/open_manipulator_playground/omy_3m_hello_moveit" to ""
+[74.715s] -- Installing: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/export_open_manipulator_playgroundExport.cmake
+[74.715s] -- Installing: /root/ros2_ws/install/open_manipulator_playground/share/open_manipulator_playground/cmake/export_open_manipulator_playgroundExport-release.cmake
+[74.718s] Invoked command in '/root/ros2_ws/build/open_manipulator_playground' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/open_manipulator_playground

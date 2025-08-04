@@ -1,0 +1,38 @@
+[0.158s] Invoking command in '/root/ros2_ws/build/om_joint_trajectory_command_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/om_joint_trajectory_command_broadcaster -- -j6 -l6
+[0.935s] [ 50%] Built target joint_trajectory_command_broadcaster_parameters
+[1.253s] [ 75%] [32mBuilding CXX object CMakeFiles/joint_trajectory_command_broadcaster.dir/src/joint_trajectory_command_broadcaster.cpp.o[0m
+[82.826s] [100%] [32m[1mLinking CXX shared library libjoint_trajectory_command_broadcaster.so[0m
+[84.319s] [100%] Built target joint_trajectory_command_broadcaster
+[84.407s] Invoked command in '/root/ros2_ws/build/om_joint_trajectory_command_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake --build /root/ros2_ws/build/om_joint_trajectory_command_broadcaster -- -j6 -l6
+[84.426s] Invoking command in '/root/ros2_ws/build/om_joint_trajectory_command_broadcaster': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/om_joint_trajectory_command_broadcaster
+[84.482s] -- Install configuration: "Release"
+[84.495s] -- Execute custom install script
+[84.505s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/include/om_joint_trajectory_command_broadcaster/joint_trajectory_command_broadcaster_parameters.hpp
+[84.510s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster//joint_trajectory_command_plugin.xml
+[84.514s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/include/joint_trajectory_command_broadcaster/joint_trajectory_command_broadcaster/joint_trajectory_command_broadcaster.hpp
+[84.515s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/include/joint_trajectory_command_broadcaster/joint_trajectory_command_broadcaster/visibility_control.h
+[84.524s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/library_path.sh
+[84.528s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/library_path.dsv
+[84.537s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/ament_index/resource_index/package_run_dependencies/om_joint_trajectory_command_broadcaster
+[84.540s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/ament_index/resource_index/parent_prefix_path/om_joint_trajectory_command_broadcaster
+[84.563s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/ament_prefix_path.sh
+[84.565s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/ament_prefix_path.dsv
+[84.566s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/path.sh
+[84.566s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/environment/path.dsv
+[84.567s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/local_setup.bash
+[84.568s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/local_setup.sh
+[84.569s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/local_setup.zsh
+[84.570s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/local_setup.dsv
+[84.574s] -- Symlinking: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/package.dsv
+[84.658s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/ament_index/resource_index/packages/om_joint_trajectory_command_broadcaster
+[84.662s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/ament_index/resource_index/controller_interface__pluginlib__plugin/om_joint_trajectory_command_broadcaster
+[84.666s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/ament_cmake_export_dependencies-extras.cmake
+[84.668s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/ament_cmake_export_targets-extras.cmake
+[84.671s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/om_joint_trajectory_command_broadcasterConfig.cmake
+[84.672s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/om_joint_trajectory_command_broadcasterConfig-version.cmake
+[84.674s] -- Up-to-date symlink: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/package.xml
+[84.677s] -- Installing: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/lib/libjoint_trajectory_command_broadcaster.so
+[84.682s] -- Set non-toolchain portion of runtime path of "/root/ros2_ws/install/om_joint_trajectory_command_broadcaster/lib/libjoint_trajectory_command_broadcaster.so" to ""
+[84.687s] -- Up-to-date: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/export_joint_trajectory_command_broadcasterExport.cmake
+[84.702s] -- Up-to-date: /root/ros2_ws/install/om_joint_trajectory_command_broadcaster/share/om_joint_trajectory_command_broadcaster/cmake/export_joint_trajectory_command_broadcasterExport-release.cmake
+[84.726s] Invoked command in '/root/ros2_ws/build/om_joint_trajectory_command_broadcaster' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/opt/ros/jazzy /usr/bin/cmake --install /root/ros2_ws/build/om_joint_trajectory_command_broadcaster

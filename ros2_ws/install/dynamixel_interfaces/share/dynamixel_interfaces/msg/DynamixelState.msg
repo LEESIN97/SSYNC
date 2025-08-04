@@ -1,0 +1,1 @@
+/root/ros2_ws/src/dynamixel_interfaces/msg/DynamixelState.msg

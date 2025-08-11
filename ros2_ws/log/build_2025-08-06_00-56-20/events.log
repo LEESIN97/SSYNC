@@ -1,0 +1,99 @@
+[0.000000] (-) TimerEvent: {}
+[0.000649] (-) JobUnselected: {'identifier': 'dynamixel_hardware_interface'}
+[0.002722] (-) JobUnselected: {'identifier': 'dynamixel_interfaces'}
+[0.003017] (-) JobUnselected: {'identifier': 'dynamixel_sdk'}
+[0.003128] (-) JobUnselected: {'identifier': 'dynamixel_sdk_custom_interfaces'}
+[0.003212] (-) JobUnselected: {'identifier': 'dynamixel_sdk_examples'}
+[0.003282] (-) JobUnselected: {'identifier': 'head_pose_estimator'}
+[0.003442] (-) JobUnselected: {'identifier': 'om_gravity_compensation_controller'}
+[0.003620] (-) JobUnselected: {'identifier': 'om_joint_trajectory_command_broadcaster'}
+[0.003697] (-) JobUnselected: {'identifier': 'om_spring_actuator_controller'}
+[0.003765] (-) JobUnselected: {'identifier': 'open_manipulator'}
+[0.003827] (-) JobUnselected: {'identifier': 'open_manipulator_bringup'}
+[0.003889] (-) JobUnselected: {'identifier': 'open_manipulator_collision'}
+[0.003954] (-) JobUnselected: {'identifier': 'open_manipulator_description'}
+[0.004565] (-) JobUnselected: {'identifier': 'open_manipulator_gui'}
+[0.004657] (-) JobUnselected: {'identifier': 'open_manipulator_moveit_config'}
+[0.004738] (-) JobUnselected: {'identifier': 'open_manipulator_playground'}
+[0.004784] (-) JobUnselected: {'identifier': 'open_manipulator_teleop'}
+[0.004825] (-) JobUnselected: {'identifier': 'realsense2_camera'}
+[0.004865] (-) JobUnselected: {'identifier': 'realsense2_camera_msgs'}
+[0.004962] (-) JobUnselected: {'identifier': 'realsense2_description'}
+[0.005059] (head_pose_alert) JobQueued: {'identifier': 'head_pose_alert', 'dependencies': OrderedDict()}
+[0.005176] (head_pose_alert) JobStarted: {'identifier': 'head_pose_alert'}
+[0.099659] (-) TimerEvent: {}
+[0.200380] (-) TimerEvent: {}
+[0.300973] (-) TimerEvent: {}
+[0.401823] (-) TimerEvent: {}
+[0.502594] (-) TimerEvent: {}
+[0.603352] (-) TimerEvent: {}
+[0.704260] (-) TimerEvent: {}
+[0.804992] (-) TimerEvent: {}
+[0.905699] (-) TimerEvent: {}
+[1.006359] (-) TimerEvent: {}
+[1.106881] (-) TimerEvent: {}
+[1.207411] (-) TimerEvent: {}
+[1.307919] (-) TimerEvent: {}
+[1.408459] (-) TimerEvent: {}
+[1.508995] (-) TimerEvent: {}
+[1.609509] (-) TimerEvent: {}
+[1.710029] (-) TimerEvent: {}
+[1.813101] (-) TimerEvent: {}
+[1.913792] (-) TimerEvent: {}
+[2.014763] (-) TimerEvent: {}
+[2.056739] (head_pose_alert) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/head_pose_alert', 'build', '--build-base', '/root/ros2_ws/build/head_pose_alert/build', 'install', '--record', '/root/ros2_ws/build/head_pose_alert/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/root/ros2_ws/src/Head_Pose_Alert/head_pose_alert', 'env': {'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'orin-desktop', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/root/ros2_ws/install/realsense2_camera/lib:/root/ros2_ws/install/realsense2_camera_msgs/lib:/root/ros2_ws/install/open_manipulator_gui/lib:/root/ros2_ws/install/open_manipulator_collision/lib:/root/ros2_ws/install/om_spring_actuator_controller/lib:/root/ros2_ws/install/om_joint_trajectory_command_broadcaster/lib:/root/ros2_ws/install/om_gravity_compensation_controller/lib:/root/ros2_ws/install/dynamixel_sdk_custom_interfaces/lib:/root/ros2_ws/install/dynamixel_hardware_interface/lib:/root/ros2_ws/install/dynamixel_sdk/lib:/root/ros2_ws/install/dynamixel_interfaces/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/root/ros2_ws/src/Head_Pose_Alert/head_pose_alert/head_pose_alert', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/root/ros2_ws/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'DISPLAY': ':0', 'LANG': 'C.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/root/ros2_ws/install/realsense2_description:/root/ros2_ws/install/realsense2_camera:/root/ros2_ws/install/realsense2_camera_msgs:/root/ros2_ws/install/open_manipulator:/root/ros2_ws/install/open_manipulator_teleop:/root/ros2_ws/install/open_manipulator_playground:/root/ros2_ws/install/open_manipulator_moveit_config:/root/ros2_ws/install/open_manipulator_gui:/root/ros2_ws/install/open_manipulator_bringup:/root/ros2_ws/install/open_manipulator_description:/root/ros2_ws/install/open_manipulator_collision:/root/ros2_ws/install/om_spring_actuator_controller:/root/ros2_ws/install/om_joint_trajectory_command_broadcaster:/root/ros2_ws/install/om_gravity_compensation_controller:/root/ros2_ws/install/head_pose_estimator:/root/ros2_ws/install/head_pose_alert:/root/ros2_ws/install/dynamixel_sdk_examples:/root/ros2_ws/install/dynamixel_sdk_custom_interfaces:/root/ros2_ws/install/dynamixel_hardware_interface:/root/ros2_ws/install/dynamixel_sdk:/root/ros2_ws/install/dynamixel_interfaces:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'COLCON_WS': '/root/ros2_ws', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/root/ros2_ws/build/head_pose_alert', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/root/ros2_ws/build/head_pose_alert/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages:/root/ros2_ws/install/realsense2_camera_msgs/lib/python3.12/site-packages:/root/ros2_ws/install/open_manipulator_teleop/lib/python3.12/site-packages:/root/ros2_ws/install/open_manipulator_bringup/lib/python3.12/site-packages:/root/ros2_ws/install/head_pose_estimator/lib/python3.12/site-packages:/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages:/root/ros2_ws/install/dynamixel_sdk_custom_interfaces/lib/python3.12/site-packages:/root/ros2_ws/install/dynamixel_sdk/lib/python3.12/site-packages:/root/ros2_ws/install/dynamixel_interfaces/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages::/usr/local/lib', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/root/ros2_ws/install/realsense2_description:/root/ros2_ws/install/realsense2_camera:/root/ros2_ws/install/realsense2_camera_msgs:/root/ros2_ws/install/open_manipulator:/root/ros2_ws/install/open_manipulator_playground:/root/ros2_ws/install/open_manipulator_moveit_config:/root/ros2_ws/install/open_manipulator_gui:/root/ros2_ws/install/open_manipulator_description:/root/ros2_ws/install/open_manipulator_collision:/root/ros2_ws/install/om_spring_actuator_controller:/root/ros2_ws/install/om_joint_trajectory_command_broadcaster:/root/ros2_ws/install/om_gravity_compensation_controller:/root/ros2_ws/install/dynamixel_sdk_examples:/root/ros2_ws/install/dynamixel_sdk_custom_interfaces:/root/ros2_ws/install/dynamixel_hardware_interface:/root/ros2_ws/install/dynamixel_sdk:/root/ros2_ws/install/dynamixel_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.114903] (-) TimerEvent: {}
+[2.215631] (-) TimerEvent: {}
+[2.316182] (-) TimerEvent: {}
+[2.377703] (head_pose_alert) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options\n'}
+[2.378301] (head_pose_alert) StderrLine: {'line': b'!!\n'}
+[2.378504] (head_pose_alert) StderrLine: {'line': b'\n'}
+[2.378678] (head_pose_alert) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.378844] (head_pose_alert) StderrLine: {'line': b"        Usage of dash-separated 'script-dir' will not be supported in future\n"}
+[2.379004] (head_pose_alert) StderrLine: {'line': b"        versions. Please use the underscore name 'script_dir' instead.\n"}
+[2.379157] (head_pose_alert) StderrLine: {'line': b'\n'}
+[2.379306] (head_pose_alert) StderrLine: {'line': b'        This deprecation is overdue, please update your project and remove deprecated\n'}
+[2.379455] (head_pose_alert) StderrLine: {'line': b'        calls to avoid build errors in the future.\n'}
+[2.379603] (head_pose_alert) StderrLine: {'line': b'\n'}
+[2.379753] (head_pose_alert) StderrLine: {'line': b'        See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.\n'}
+[2.379906] (head_pose_alert) StderrLine: {'line': b'        ********************************************************************************\n'}
+[2.380050] (head_pose_alert) StderrLine: {'line': b'\n'}
+[2.380197] (head_pose_alert) StderrLine: {'line': b'!!\n'}
+[2.380343] (head_pose_alert) StderrLine: {'line': b'  opt = self.warn_dash_deprecation(opt, section)\n'}
+[2.416330] (-) TimerEvent: {}
+[2.517047] (-) TimerEvent: {}
+[2.617981] (-) TimerEvent: {}
+[2.704591] (head_pose_alert) StdoutLine: {'line': b'running egg_info\n'}
+[2.718137] (-) TimerEvent: {}
+[2.753278] (head_pose_alert) StdoutLine: {'line': b'writing ../../../build/head_pose_alert/head_pose_alert.egg-info/PKG-INFO\n'}
+[2.754125] (head_pose_alert) StdoutLine: {'line': b'writing dependency_links to ../../../build/head_pose_alert/head_pose_alert.egg-info/dependency_links.txt\n'}
+[2.754381] (head_pose_alert) StdoutLine: {'line': b'writing entry points to ../../../build/head_pose_alert/head_pose_alert.egg-info/entry_points.txt\n'}
+[2.754651] (head_pose_alert) StdoutLine: {'line': b'writing requirements to ../../../build/head_pose_alert/head_pose_alert.egg-info/requires.txt\n'}
+[2.754841] (head_pose_alert) StdoutLine: {'line': b'writing top-level names to ../../../build/head_pose_alert/head_pose_alert.egg-info/top_level.txt\n'}
+[2.818302] (-) TimerEvent: {}
+[2.847014] (head_pose_alert) StdoutLine: {'line': b"reading manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'\n"}
+[2.848833] (head_pose_alert) StdoutLine: {'line': b"writing manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'\n"}
+[2.849268] (head_pose_alert) StdoutLine: {'line': b'running build\n'}
+[2.849584] (head_pose_alert) StdoutLine: {'line': b'running build_py\n'}
+[2.853153] (head_pose_alert) StdoutLine: {'line': b'copying head_pose_alert/mqtt_motor_node.py -> /root/ros2_ws/build/head_pose_alert/build/lib/head_pose_alert\n'}
+[2.853964] (head_pose_alert) StdoutLine: {'line': b'running install\n'}
+[2.865840] (head_pose_alert) StdoutLine: {'line': b'running install_lib\n'}
+[2.912595] (head_pose_alert) StdoutLine: {'line': b'copying /root/ros2_ws/build/head_pose_alert/build/lib/head_pose_alert/mqtt_motor_node.py -> /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert\n'}
+[2.913827] (head_pose_alert) StdoutLine: {'line': b'byte-compiling /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert/mqtt_motor_node.py to mqtt_motor_node.cpython-312.pyc\n'}
+[2.918373] (-) TimerEvent: {}
+[2.922738] (head_pose_alert) StdoutLine: {'line': b'running install_data\n'}
+[2.923179] (head_pose_alert) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.973005] (head_pose_alert) StdoutLine: {'line': b"removing '/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info' (and everything under it)\n"}
+[2.973746] (head_pose_alert) StdoutLine: {'line': b'Copying ../../../build/head_pose_alert/head_pose_alert.egg-info to /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info\n'}
+[2.974250] (head_pose_alert) StdoutLine: {'line': b'running install_scripts\n'}
+[3.018578] (-) TimerEvent: {}
+[3.119275] (-) TimerEvent: {}
+[3.219958] (-) TimerEvent: {}
+[3.279982] (head_pose_alert) StdoutLine: {'line': b'Installing head_pose_alert script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert\n'}
+[3.283684] (head_pose_alert) StdoutLine: {'line': b'Installing headpose_to_joint script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert\n'}
+[3.284032] (head_pose_alert) StdoutLine: {'line': b'Installing mqtt_motor_node script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert\n'}
+[3.284314] (head_pose_alert) StdoutLine: {'line': b"writing list of installed files to '/root/ros2_ws/build/head_pose_alert/install.log'\n"}
+[3.320329] (-) TimerEvent: {}
+[3.376084] (head_pose_alert) CommandEnded: {'returncode': 0}
+[3.407637] (head_pose_alert) JobEnded: {'identifier': 'head_pose_alert', 'rc': 0}
+[3.414244] (-) EventReactorShutdown: {}

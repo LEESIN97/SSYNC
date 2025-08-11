@@ -1,0 +1,41 @@
+[2.542s] Invoking command in '/root/ros2_ws/src/Head_Pose_Alert/head_pose_alert': PYTHONPATH=/root/ros2_ws/build/head_pose_alert/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/head_pose_alert build --build-base /root/ros2_ws/build/head_pose_alert/build install --record /root/ros2_ws/build/head_pose_alert/install.log --single-version-externally-managed install_data
+[2.859s] /usr/lib/python3/dist-packages/setuptools/dist.py:744: SetuptoolsDeprecationWarning: Invalid dash-separated options
+[2.860s] !!
+[2.860s] 
+[2.860s]         ********************************************************************************
+[2.860s]         Usage of dash-separated 'script-dir' will not be supported in future
+[2.861s]         versions. Please use the underscore name 'script_dir' instead.
+[2.861s] 
+[2.861s]         This deprecation is overdue, please update your project and remove deprecated
+[2.861s]         calls to avoid build errors in the future.
+[2.861s] 
+[2.861s]         See https://setuptools.pypa.io/en/latest/userguide/declarative_config.html for details.
+[2.861s]         ********************************************************************************
+[2.862s] 
+[2.862s] !!
+[2.862s]   opt = self.warn_dash_deprecation(opt, section)
+[3.159s] running egg_info
+[3.201s] writing ../../../build/head_pose_alert/head_pose_alert.egg-info/PKG-INFO
+[3.205s] writing dependency_links to ../../../build/head_pose_alert/head_pose_alert.egg-info/dependency_links.txt
+[3.205s] writing entry points to ../../../build/head_pose_alert/head_pose_alert.egg-info/entry_points.txt
+[3.206s] writing requirements to ../../../build/head_pose_alert/head_pose_alert.egg-info/requires.txt
+[3.206s] writing top-level names to ../../../build/head_pose_alert/head_pose_alert.egg-info/top_level.txt
+[3.298s] reading manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'
+[3.302s] writing manifest file '../../../build/head_pose_alert/head_pose_alert.egg-info/SOURCES.txt'
+[3.302s] running build
+[3.303s] running build_py
+[3.306s] copying head_pose_alert/mqtt_motor_node.py -> /root/ros2_ws/build/head_pose_alert/build/lib/head_pose_alert
+[3.306s] running install
+[3.320s] running install_lib
+[3.364s] copying /root/ros2_ws/build/head_pose_alert/build/lib/head_pose_alert/mqtt_motor_node.py -> /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert
+[3.366s] byte-compiling /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert/mqtt_motor_node.py to mqtt_motor_node.cpython-312.pyc
+[3.373s] running install_data
+[3.373s] running install_egg_info
+[3.420s] removing '/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info' (and everything under it)
+[3.421s] Copying ../../../build/head_pose_alert/head_pose_alert.egg-info to /root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages/head_pose_alert-0.1.0-py3.12.egg-info
+[3.426s] running install_scripts
+[3.716s] Installing head_pose_alert script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+[3.716s] Installing headpose_to_joint script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+[3.716s] Installing mqtt_motor_node script to /root/ros2_ws/install/head_pose_alert/lib/head_pose_alert
+[3.717s] writing list of installed files to '/root/ros2_ws/build/head_pose_alert/install.log'
+[3.801s] Invoked command in '/root/ros2_ws/src/Head_Pose_Alert/head_pose_alert' returned '0': PYTHONPATH=/root/ros2_ws/build/head_pose_alert/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/ros2_ws/install/head_pose_alert/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/head_pose_alert build --build-base /root/ros2_ws/build/head_pose_alert/build install --record /root/ros2_ws/build/head_pose_alert/install.log --single-version-externally-managed install_data

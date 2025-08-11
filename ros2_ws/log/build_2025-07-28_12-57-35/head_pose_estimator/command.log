@@ -1,2 +1,0 @@
-Invoking command in '/root/ros2_ws/build/head_pose_estimator': /usr/bin/cmake /root/ros2_ws/src/head_pose_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/head_pose_estimator
-Invoked command in '/root/ros2_ws/build/head_pose_estimator' returned '1': /usr/bin/cmake /root/ros2_ws/src/head_pose_estimator -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCMAKE_INSTALL_PREFIX=/root/ros2_ws/install/head_pose_estimator
